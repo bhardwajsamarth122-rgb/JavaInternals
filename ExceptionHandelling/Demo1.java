@@ -1,12 +1,18 @@
 package ExceptionHandelling;
 
+import java.util.Scanner;
+
 public class Demo1 {
     public static void main(String[] args) {
-        int a = 5;
-        int b = 0;
+
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter a : ");
+        double a = sc.nextDouble();
+        System.out.print("Enter b : ");
+        double b = sc.nextDouble();
 
         try{
-            System.out.println(a / b);
+            System.out.printf("%.2f%n", a / b);
         } catch(ArithmeticException e) {
             System.out.println("b Can not be zero");
         }
